@@ -1,1 +1,4 @@
 print ("Hello World")
+global (x=5)
+print ("3 + x")
+print ("3 + x")
